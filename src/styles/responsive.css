@@ -1,0 +1,103 @@
+/* ============================================================
+   StudyDeck — Responsive rules
+   ============================================================ */
+
+@media (max-width: 1180px) {
+  .grid-4, .edu-counter-grid, .edu-feedback-grid { grid-template-columns: repeat(2, 1fr); }
+  .edu-cat-grid { grid-template-columns: repeat(3, 1fr); }
+  .edu-course-grid { grid-template-columns: repeat(2, 1fr); }
+  .grid-3 { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+}
+
+@media (max-width: 1020px) {
+  .edu-hero .container, .edu-grow-grid { grid-template-columns: 1fr; }
+  .edu-hero-student img { max-height: 360px; }
+  .grid-70-30, .grid-60-40 { grid-template-columns: 1fr; }
+  .sidebar {
+    position: fixed;
+    left: 0;
+    top: 0;
+    transform: translateX(-100%);
+    box-shadow: var(--shadow-md);
+  }
+  .sidebar.open { transform: translateX(0); }
+  .icon-btn.sidebar-toggle { display: grid; }
+  .topbar-search { display: none; }
+}
+
+@media (max-width: 860px) {
+  .edu-nav-links { display: none; }
+  .hamburger { display: flex; }
+  .nav-cta .btn-outline { display: none; }
+  .grid-4 { grid-template-columns: repeat(2, 1fr); }
+  .footer-grid { grid-template-columns: 1fr 1fr; }
+  .auth-visual { display: none; }
+  .auth-wrap { grid-template-columns: 1fr; }
+  .auth-form-side { padding-top: 76px; }
+}
+
+@media (max-width: 640px) {
+  .container { padding: 0 16px; }
+  .site-nav .container { height: 60px; }
+  .hero { padding: 48px 0 36px; }
+  .hero-actions { flex-direction: column; align-items: stretch; }
+  .hero-actions .btn { width: 100%; }
+  .grid-4, .grid-3, .grid-2, .edu-cat-grid, .edu-course-grid, .edu-counter-grid, .edu-feedback-grid { grid-template-columns: 1fr; }
+  .edu-promo-banner, .edu-start-banner { padding: 28px 22px; }
+  .edu-promo-tiles { display: none; }
+  .section { padding: 48px 0; }
+  .cta-section { margin: 0 16px; padding: 32px 20px; }
+  .footer-grid { grid-template-columns: 1fr 1fr; gap: 24px; }
+  .footer-grid .footer-col:first-child { grid-column: 1 / -1; margin-bottom: 6px; }
+  .footer-bottom { flex-direction: column; align-items: flex-start; }
+  .page-content { padding: 16px; }
+  .page-head { flex-direction: column; align-items: flex-start; }
+  .topbar { padding: 0 16px; }
+  .table-wrap table { min-width: 560px; }
+  .msg { max-width: 88%; }
+  .modal { padding: 20px; }
+  .hero-ring-outer { width: 260px; height: 260px; }
+  .hero-circle { width: 236px; height: 236px; }
+  .hero-stat-pill.left { left: 0; top: 60%; padding: 8px 10px; }
+  .hero-stat-pill.top-right { right: 0; top: 0; padding: 8px 10px; min-width: 96px; }
+  .hero-stat-pill.bottom-right { right: 0; bottom: 8px; padding: 8px 10px; }
+  .preview-metrics { grid-template-columns: 1fr; }
+  .mini-chat-panel { right: 16px; bottom: 76px; width: calc(100vw - 32px); }
+  .mini-chat-fab { right: 16px; bottom: 16px; }
+}
+
+@media (max-width: 420px) {
+  .btn { padding: 9px 14px; font-size: 0.88rem; }
+  .stat-card .stat-value { font-size: 1.55rem; }
+  .avatar { width: 34px; height: 34px; font-size: 0.75rem; }
+  .icon-btn { width: 34px; height: 34px; }
+}
+
+/* Convert data tables to stacked cards on very small screens where marked */
+@media (max-width: 560px) {
+  .stack-mobile thead { display: none; }
+  .stack-mobile, .stack-mobile tbody, .stack-mobile tr, .stack-mobile td { display: block; width: 100%; }
+  .stack-mobile tr {
+    border: 1px solid var(--border-light);
+    border-radius: var(--radius-card);
+    margin-bottom: 12px;
+    padding: 8px 4px;
+  }
+  .stack-mobile td {
+    border: none;
+    padding: 8px 14px;
+    display: flex;
+    justify-content: space-between;
+    gap: 10px;
+    font-size: 0.85rem;
+  }
+  .stack-mobile td::before {
+    content: attr(data-label);
+    font-weight: 600;
+    color: var(--text-muted);
+    font-size: 0.72rem;
+    text-transform: uppercase;
+    letter-spacing: 0.04em;
+  }
+}
